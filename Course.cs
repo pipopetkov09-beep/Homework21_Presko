@@ -30,6 +30,7 @@ namespace Homework21_Presko
             return false;
         }
 
+        
         public void PrintInfo()
         {
             Console.WriteLine($"Course: {Name}");
